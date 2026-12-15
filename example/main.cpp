@@ -2,6 +2,7 @@
 #include <iostream>
 #include <pqrs/osx/autorelease_pool.hpp>
 #include <pqrs/osx/input_source_selector.hpp>
+#include <pqrs/thread_wait.hpp>
 
 namespace {
 auto global_wait = pqrs::make_thread_wait();
